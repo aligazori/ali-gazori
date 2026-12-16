@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LinkPulse</string>
+    <string name="accessibility_service_label">دستیار هوشمند لینکدین LinkPulse</string>
+    <string name="accessibility_service_description">هنگام فعال بودن اتوماسیون، فید لینکدین را بررسی می‌کند، با Gemini کامنت طبیعی می‌سازد و در چارچوب محدودیت روزانه لایک و کامنت ثبت می‌کند.</string>
+</resources>

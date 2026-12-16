@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LinkPulse</string>
+    <string name="accessibility_service_label">LinkPulse LinkedIn Assistant</string>
+    <string name="accessibility_service_description">Monitors the LinkedIn feed when automation is active to read posts, generate context-aware comments via Gemini, and automate likes and comments within your configured limits.</string>
+</resources>
